@@ -1,0 +1,11 @@
+# Keep raw PDFs and plaintext data out of the repo — only encrypted data is pushed
+papers/
+*.tar.gz
+hydrogel_research.md
+hydrogel_medicine_trends_report.md
+hydrogel_research.decrypted.md
+fnp_scrape/
+PASSWORD.txt
+shops_scrape/
+cakes_big/
+Me.zip
